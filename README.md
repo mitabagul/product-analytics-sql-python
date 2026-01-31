@@ -28,3 +28,10 @@ Instructions will be added as the analysis evolves.
 ## Trade-offs & Assumptions
 - Prioritizes metric clarity and reproducibility over complexity
 - Uses simplified datasets for demonstration purposes
+
+## Example Output
+Running the Python KPI script computes metrics from `data/orders.csv`, such as total orders, revenue, AOV, and active customers.
+
+To run:
+- `python3 notebooks/kpi_analysis.py`
+

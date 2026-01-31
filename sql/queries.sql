@@ -18,3 +18,7 @@
 -- SELECT
 --   SUM(amount) * 1.0 / COUNT(DISTINCT order_id) AS aov
 -- FROM orders;
+
+-- Example validation query (SQLite-compatible)
+SELECT COUNT(DISTINCT order_id) AS total_orders
+FROM orders;
